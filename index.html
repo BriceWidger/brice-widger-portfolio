@@ -4,20 +4,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile Portfolio</title>
+    <title>Brice Widger | Front-End Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400&display=swap"
         rel="stylesheet">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-    <meta name="description" content="A professional portfolio showcasing projects, skills, and education.">
+    <meta name="description" content="Brice Widger's front-end developer portfolio featuring production-style projects, technical skills, and contact information for hiring opportunities.">
     <meta name="author" content="Brice Widger">
     <meta name="keywords" content="portfolio, web developer, front-end, projects, skills">
     <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Brice Widger | Front-End Developer Portfolio">
+    <meta property="og:description" content="Explore selected projects, technical skills, and contact details.">
+    <meta property="og:type" content="website">
     <!-- Added meta tags for SEO -->
 </head>
 
 <body>
-    <nav class="timeline">
+    <a class="skip-link" href="#projects">Skip to Projects</a>
+    <nav class="timeline" aria-label="Primary">
         <ul>
             <li><a href="#introduction">Introduction</a></li>
             <li><a href="#about">About Me</a></li>
@@ -37,8 +43,9 @@
                 <div class="hero-buttons">
                     <a href="#projects" class="btn">View My Work</a>
                     <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    <a href="https://github.com/BriceWidger" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Profile</a>
                 </div>
-                <div class="profile-pic-crop" style="display: flex; justify-content: center; align-items: center;">
+                <div class="profile-pic-crop">
                     <img class="profile-pic" src="images/profile-pic-me.jpg" alt="Brice Widger">
                 </div>
             </div>
@@ -113,8 +120,8 @@
                 <h2>Projects</h2>
                 <div class="projects-container">
                     <div class="project-card">
-                        <a href="https://event-planner-navy.vercel.app/" target="_blank">
-                            <img class="project-image" src="images/event_planner_demo.png" alt="Event Planner">
+                        <a href="https://event-planner-navy.vercel.app/" target="_blank" rel="noopener noreferrer">
+                            <img class="project-image" src="images/event_planner_demo.png" alt="Event Planner" loading="lazy" decoding="async">
                         </a>
                         <div class="project-card-content">
                             <h3>Event Planner</h3>
@@ -126,16 +133,36 @@
                                 <span>jsPDF</span>
                             </div>
                             <div class="project-actions">
-                                <a href="https://event-planner-navy.vercel.app/" target="_blank" class="btn">View
+                                <a href="https://event-planner-navy.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn">View
                                     Live</a>
-                                <a href="https://github.com/BriceWidger/event-planner" target="_blank" class="btn">View
+                                <a href="https://github.com/BriceWidger/event-planner" target="_blank" rel="noopener noreferrer" class="btn">View
                                     Code</a>
                             </div>
                         </div>
                     </div>
                     <div class="project-card">
-                        <a href="https://aliexpress-clone-final.vercel.app/" target="_blank">
-                            <img class="project-image" src="images/aliexpress_clone_demo.png" alt="AliExpress Clone">
+                        <a href="https://personal-productivity-dashboard-phi.vercel.app/" target="_blank" rel="noopener noreferrer">
+                            <img class="project-image dashboard-preview" src="images/personal_productivity_dashboard_demo.png" alt="Personal Productivity Dashboard" loading="lazy" decoding="async">
+                        </a>
+                        <div class="project-card-content">
+                            <h3>Personal Productivity Dashboard</h3>
+                            <p>A local-first dashboard built with Next.js and TypeScript for tracking coding sessions, goals, job applications, and daily tasks.</p>
+                            <div class="project-tech">
+                                <span>Next.js</span>
+                                <span>TypeScript</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://personal-productivity-dashboard-phi.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn">View
+                                    Live</a>
+                                <a href="https://github.com/BriceWidger/personal-productivity-dashboard" target="_blank" rel="noopener noreferrer" class="btn">View
+                                    Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <a href="https://aliexpress-clone-final.vercel.app/" target="_blank" rel="noopener noreferrer">
+                            <img class="project-image" src="images/aliexpress_clone_demo.png" alt="AliExpress Clone" loading="lazy" decoding="async">
                         </a>
                         <div class="project-card-content">
                             <h3>AliExpress Clone</h3>
@@ -147,9 +174,9 @@
                                 <span>JavaScript</span>
                             </div>
                             <div class="project-actions">
-                                <a href="https://aliexpress-clone-final.vercel.app/" target="_blank" class="btn">View
+                                <a href="https://aliexpress-clone-final.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn">View
                                     Live</a>
-                                <a href="https://github.com/BriceWidger/aliexpress-clone" target="_blank"
+                                <a href="https://github.com/BriceWidger/aliexpress-clone" target="_blank" rel="noopener noreferrer"
                                     class="btn">View Code</a>
                             </div>
                         </div>
@@ -175,17 +202,18 @@
         </section>
 
         <section id="contact" class="full-page">
-            <div class="content-container contact-container" style="max-width: 800px;">
+            <div class="content-container contact-container">
                 <h2>Contact</h2>
+                <p class="contact-note">Best for hiring inquiries, contract work, and collaboration opportunities.</p>
                 <form action="https://formspree.io/f/xbloaavb" method="POST">
                     <label for="name">Name:</label>
-                    <input type="text" id="name" name="name" required>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
 
                     <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" required>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
 
                     <label for="message">Message:</label>
-                    <textarea id="message" name="message" rows="5" style="width: 100%;" required></textarea>
+                    <textarea id="message" name="message" rows="5" required></textarea>
 
                     <button type="submit">Send</button>
                 </form>
@@ -194,7 +222,9 @@
     </main>
 
     <footer>
-        &copy; 2025 Brice Widger. All rights reserved.
+        &copy; <span id="current-year">2026</span> Brice Widger. All rights reserved.
+        <span class="footer-divider">|</span>
+        <a href="https://github.com/BriceWidger" target="_blank" rel="noopener noreferrer">GitHub</a>
     </footer>
 
     <script src="js/script.js"></script>

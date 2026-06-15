@@ -7,8 +7,8 @@ body {
   overflow-x: hidden;
   background-color: transparent !important;
   color: var(--text-color);
-  forced-color-adjust: none !important;
   -webkit-forced-color-adjust: none !important;
+  forced-color-adjust: none !important;
 }
 
 body {
@@ -46,8 +46,8 @@ body:before {
   backdrop-filter: none !important;
   -webkit-color-scheme: only light;
   color-scheme: only light;
-  forced-color-adjust: none !important;
   -webkit-forced-color-adjust: none !important;
+  forced-color-adjust: none !important;
   -webkit-color-scheme: light;
   /* iOS Safari specific fixes */
   -webkit-transform: translateZ(0);
@@ -75,6 +75,26 @@ body:before {
 
 body {
   overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -48px;
+  padding: 10px 14px;
+  background: #111;
+  color: #fff;
+  border-radius: 8px;
+  z-index: 2000;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 12px;
 }
 
 /* Typography Improvements */
@@ -132,6 +152,15 @@ a:hover {
 
 a.active {
   white-space: nowrap; /* Prevent text wrapping */
+}
+
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--link-color);
+  outline-offset: 2px;
 }
 
 /* Button Styling */
@@ -209,6 +238,12 @@ button:hover {
   justify-content: center;
   gap: 20px; /* Add spacing between buttons */
   margin-top: 20px; /* Add margin to separate buttons from other elements */
+}
+
+.profile-pic-crop {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 /* Section Spacing */
@@ -420,6 +455,12 @@ section.visible {
   transform: scale(1.05); /* Slight zoom effect on hover */
 }
 
+.project-card img.dashboard-preview {
+  aspect-ratio: 1920 / 2088;
+  object-fit: cover;
+  object-position: center top;
+}
+
 .project-card-content {
   padding: 20px; /* Increase padding for better spacing */
   text-align: center; /* Center content including h3 */
@@ -591,6 +632,7 @@ footer {
   box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08); /* Softer shadow */
   font-size: 0.95rem; /* Slightly smaller for elegance */
   border-top: 2px solid var(--accent-color); /* Accent color top border */
+  -webkit-backdrop-filter: blur(5px);
   backdrop-filter: blur(5px); /* Subtle blur effect */
   font-weight: 400;
 }
@@ -663,6 +705,21 @@ form textarea {
   transition: border-color var(--transition-duration) ease-in-out,
     box-shadow var(--transition-duration) ease-in-out,
     background-color var(--transition-duration) ease-in-out;
+}
+
+#contact .contact-container {
+  max-width: 800px;
+}
+
+.contact-note {
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.footer-divider {
+  margin: 0 8px;
+  color: #888;
 }
 
 form input:focus,
@@ -908,6 +965,10 @@ form textarea:focus {
   .timeline {
     padding: 10px 0; /* Adjust padding for smaller screens */
   }
+
+  section {
+    scroll-margin-top: 16px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -967,3 +1028,13 @@ form textarea:focus {
 
 /* Note: Google Search app WebView has known background rendering issues.
    Users can tap "Open in Safari" for optimal viewing experience. */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

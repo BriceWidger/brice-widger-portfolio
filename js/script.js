@@ -1,11 +1,42 @@
 document.addEventListener("DOMContentLoaded", () => {
-  console.log("Portfolio script loaded successfully.");
-  // Added a console log for debugging and confirmation
-
   const sections = document.querySelectorAll("section");
   const navLinks = document.querySelectorAll(".timeline ul li a");
   const progressBars = document.querySelectorAll(".progress-bar");
   const scrollIndicator = document.querySelector(".scroll-indicator");
+  const currentYear = document.querySelector("#current-year");
+  const timeline = document.querySelector(".timeline");
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  const getScrollOffset = () => {
+    if (!timeline) return 0;
+
+    const timelineStyle = window.getComputedStyle(timeline);
+    const isFixedLike =
+      timelineStyle.position === "fixed" || timelineStyle.position === "sticky";
+
+    return isFixedLike ? timeline.offsetHeight + 10 : 10;
+  };
+
+  const scrollToSection = (selector) => {
+    const targetSection = document.querySelector(selector);
+    if (!targetSection) return;
+
+    const targetTop =
+      targetSection.getBoundingClientRect().top +
+      window.pageYOffset -
+      getScrollOffset();
+
+    window.scrollTo({
+      top: targetTop,
+      behavior: prefersReducedMotion ? "auto" : "smooth",
+    });
+  };
+
+  if (currentYear) {
+    currentYear.textContent = String(new Date().getFullYear());
+  }
 
   sections.forEach((section) => {
     if (section.id !== "introduction") section.classList.add("hidden");
@@ -49,10 +80,12 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // Fade out the scroll indicator as the user scrolls down
-    if (window.scrollY > 50) {
-      scrollIndicator.classList.add("hidden");
-    } else {
-      scrollIndicator.classList.remove("hidden");
+    if (scrollIndicator) {
+      if (window.scrollY > 50) {
+        scrollIndicator.classList.add("hidden");
+      } else {
+        scrollIndicator.classList.remove("hidden");
+      }
     }
   };
 
@@ -61,7 +94,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const allVisible = Array.from(sections).every((section) =>
       section.classList.contains("visible")
     );
-    if (allVisible) {
+    if (allVisible && scrollIndicator) {
       scrollIndicator.classList.add("hidden");
     }
   };
@@ -70,6 +103,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const backToTopButton = document.createElement("button");
   backToTopButton.classList.add("back-to-top");
   backToTopButton.innerHTML = "↑";
+  backToTopButton.setAttribute("aria-label", "Back to top");
+  backToTopButton.setAttribute("title", "Back to top");
   document.body.appendChild(backToTopButton);
 
   window.addEventListener("scroll", () => {
@@ -81,18 +116,22 @@ document.addEventListener("DOMContentLoaded", () => {
     } else {
       backToTopButton.classList.remove("visible");
     }
-  });
+  }, { passive: true });
 
   backToTopButton.addEventListener("click", () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({
+      top: 0,
+      behavior: prefersReducedMotion ? "auto" : "smooth",
+    });
   });
 
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     anchor.addEventListener("click", function (e) {
+      const targetSelector = this.getAttribute("href");
+      if (!targetSelector || targetSelector === "#") return;
+
       e.preventDefault();
-      document.querySelector(this.getAttribute("href")).scrollIntoView({
-        behavior: "smooth",
-      });
+      scrollToSection(targetSelector);
     });
   });
 
