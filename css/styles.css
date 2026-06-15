@@ -32,7 +32,7 @@ body:before {
   width: 100vw;
   height: 100vh;
   z-index: -10;
-  background: url("/images/city-architecture-landscape-digital-art.jpg")
+  background: url("../images/city-architecture-landscape-digital-art.jpg")
     no-repeat center center;
   background-size: cover;
   background-repeat: no-repeat;

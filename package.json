@@ -1,7 +1,7 @@
 {
-  "name": "portfolio-project-two",
+  "name": "brice-widger-portfolio",
   "version": "1.0.0",
-  "description": "## Overview This project is a personal portfolio website that showcases an individual's profile, projects, and skills. It includes an introduction section, a profile picture, and navigation links to different sections of the portfolio.",
+  "description": "Personal portfolio website for Brice Widger — a front-end developer based in NYC. Showcases projects, skills, education, and contact information.",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
