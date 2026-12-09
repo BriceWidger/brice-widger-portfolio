@@ -19,7 +19,6 @@ body {
   line-height: 1.6; /* Adjusted for better readability */
   margin: 0;
   padding: 0; /* Removed unnecessary padding */
-  cursor: url("images/custom-cursor.png"), auto;
   scroll-behavior: smooth;
 }
 
@@ -65,8 +64,6 @@ body:before {
   --card-background: #ffffff;
   --card-shadow: rgba(0, 0, 0, 0.1);
   --border-color: #e0e0e0;
-  --progress-background: #e6e6e6;
-  --progress-bar: #0077cc;
   --accent-color: #ff6f61; /* Accent color for highlights */
   --button-hover-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Subtle shadow for button hover */
   --section-spacing: 50px; /* Consistent spacing between sections */
@@ -471,6 +468,18 @@ section.visible {
   gap: 20px; /* Add spacing between elements */
 }
 
+.project-card-content h3 {
+  font-size: 1.35rem;
+  letter-spacing: 0;
+  margin: 0;
+  text-transform: none;
+}
+
+.project-card-content p,
+.project-card-content .project-tech {
+  margin-bottom: 0;
+}
+
 .project-tech {
   margin-bottom: 15px; /* Add margin to separate from buttons */
 }
@@ -563,53 +572,36 @@ section.visible {
 }
 
 .skills {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 40px; /* Balanced spacing between skill items */
-  align-items: stretch; /* Ensure consistent height */
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
 }
 
 .skill {
-  width: 140px; /* Slightly wider for better proportion */
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 15px; /* Add padding for better visual weight */
-  background: rgba(255, 255, 255, 0.1); /* Subtle background */
+  padding: 18px;
+  text-align: left;
+  background: rgba(244, 244, 249, 0.7);
+  border: 1px solid var(--border-color);
   border-radius: 8px;
   transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
 .skill:hover {
   transform: translateY(-2px);
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(244, 244, 249, 0.95);
 }
 
 .skill h3 {
-  margin-bottom: 8px;
+  margin: 0 0 8px;
+  font-size: 1rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.skill p {
+  margin: 0;
   font-size: 0.95rem;
-  font-weight: 600; /* Ensure consistency with other headings */
-}
-
-.skill .progress {
-  width: 100%;
-  background: rgba(255, 255, 255, 0.3); /* More visible background */
-  border-radius: 8px; /* Slightly more rounded */
-  overflow: hidden;
-  margin-top: 12px;
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1); /* Subtle inset shadow */
-}
-
-.skill .progress-bar {
-  height: 10px; /* Slightly taller for better visibility */
-  background: linear-gradient(45deg, var(--accent-color), var(--link-color)); /* Gradient for visual appeal */
-  width: 0;
-  transition: width var(--transition-duration) ease-in-out,
-    box-shadow var(--transition-duration) ease-in-out;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* External shadow for depth */
-  border-radius: 8px;
 }
 
 .hidden {
@@ -934,14 +926,7 @@ form textarea:focus {
   }
 
   .skills {
-    flex-direction: column;
-    align-items: center;
-    gap: 30px; /* Reduced spacing for smaller screens */
-  }
-
-  .skill {
-    width: 100%;
-    max-width: 300px; /* Limit skill width */
+    grid-template-columns: 1fr;
   }
 
   .timeline ul {

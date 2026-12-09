@@ -4,19 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brice Widger | Front-End Developer Portfolio</title>
+    <title>Brice Widger | Software Developer Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400&display=swap"
         rel="stylesheet">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-    <meta name="description" content="Brice Widger's front-end developer portfolio featuring production-style projects, technical skills, and contact information for hiring opportunities.">
+    <meta name="description" content="Brice Widger is a Brooklyn-based software developer seeking an entry-level role, with independent projects built using React, Next.js, TypeScript, and PostgreSQL.">
     <meta name="author" content="Brice Widger">
-    <meta name="keywords" content="portfolio, web developer, front-end, projects, skills">
+    <meta name="keywords" content="portfolio, software developer, NYC, front-end, full-stack, projects">
     <meta name="color-scheme" content="light">
-    <meta property="og:title" content="Brice Widger | Front-End Developer Portfolio">
-    <meta property="og:description" content="Explore selected projects, technical skills, and contact details.">
+    <meta property="og:title" content="Brice Widger | Software Developer Portfolio">
+    <meta property="og:description" content="Explore Brice Widger's software projects, technical skills, and contact details.">
     <meta property="og:type" content="website">
     <!-- Added meta tags for SEO -->
 </head>
@@ -38,8 +38,7 @@
         <section id="introduction" class="full-page">
             <div class="content-container introduction-container">
                 <h1>Brice Widger</h1>
-                <p id="intro-text">Hello! I'm Brice Widger, a NYC-based front-end developer driven to craft engaging and
-                    user-friendly web experiences.</p>
+                <p id="intro-text">I'm a Brooklyn-based software developer building full-stack and front-end apps with React, Next.js, TypeScript, and PostgreSQL. I'm seeking my first software development role in NYC.</p>
                 <div class="hero-buttons">
                     <a href="#projects" class="btn">View My Work</a>
                     <a href="#contact" class="btn btn-secondary">Get in Touch</a>
@@ -58,16 +57,9 @@
         <section id="about" class="full-page">
             <div class="content-container about-container">
                 <h2>About Me</h2>
-                <p>I am passionate about leveraging technology to transform ideas into impactful and meaningful digital
-                    solutions. I take pride in engineering products that are not only valuable to users but also
-                    enjoyable and seamless to interact with. For me, every project is a reflection of my dedication and
-                    craftsmanship, and I strive to create work that I am genuinely proud of.</p>
-                <p>Beyond technology, I enjoy riding electric unicycles, staying active, traveling, creating online
-                    content, and exploring social dynamics. My strengths include creativity, effective communication,
-                    and empathy—qualities essential for collaboration and connecting with diverse perspectives.</p>
-                <p>My aspiration is to work digitally and nomadically, enabling me to travel the world, immerse myself
-                    in different cultures, and continue pursuing my passion for technology while making a positive
-                    impact.</p>
+                <p>I earned a B.S. in Software Development from Bellevue University.</p>
+                <p>My independent projects include a full-stack expense triage app, an event registration workflow, and a local-first productivity dashboard. Across them, I've built API routes and relational data models, added schema validation and client-side state, and implemented persistent browser storage.</p>
+                <p>Alongside my software projects, I bring experience in NYC delivery logistics and restaurant operations, including staff coaching, shift scheduling, and inventory planning. Those roles strengthened my communication, prioritization, and problem-solving skills in fast-paced environments.</p>
             </div>
         </section>
 
@@ -76,40 +68,20 @@
                 <h2>Skills</h2>
                 <div class="skills">
                     <div class="skill">
-                        <h3>HTML</h3>
-                        <div class="progress">
-                            <div class="progress-bar" data-progress="90"></div>
-                        </div>
+                        <h3>Languages &amp; Data</h3>
+                        <p>TypeScript, JavaScript, SQL, HTML5, CSS3</p>
                     </div>
                     <div class="skill">
-                        <h3>CSS</h3>
-                        <div class="progress">
-                            <div class="progress-bar" data-progress="80"></div>
-                        </div>
+                        <h3>Frameworks &amp; UI</h3>
+                        <p>React, Next.js, Tailwind CSS, Bootstrap, React Router</p>
                     </div>
                     <div class="skill">
-                        <h3>JavaScript</h3>
-                        <div class="progress">
-                            <div class="progress-bar" data-progress="70"></div>
-                        </div>
+                        <h3>Data &amp; APIs</h3>
+                        <p>Neon PostgreSQL, REST APIs, Zod validation</p>
                     </div>
                     <div class="skill">
-                        <h3>React.js</h3>
-                        <div class="progress">
-                            <div class="progress-bar" data-progress="75"></div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <h3>JSX</h3>
-                        <div class="progress">
-                            <div class="progress-bar" data-progress="70"></div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <h3>Bootstrap</h3>
-                        <div class="progress">
-                            <div class="progress-bar" data-progress="85"></div>
-                        </div>
+                        <h3>Tools</h3>
+                        <p>Git, GitHub, Vercel, npm</p>
                     </div>
                 </div>
             </div>
@@ -120,17 +92,39 @@
                 <h2>Projects</h2>
                 <div class="projects-container">
                     <div class="project-card">
+                        <a href="https://ops-expense-triage.vercel.app/" target="_blank" rel="noopener noreferrer">
+                            <img class="project-image" src="images/ops_expense_triage_demo.png" alt="Operational Expense Triage dashboard showing expense batch ingestion" loading="lazy" decoding="async">
+                        </a>
+                        <div class="project-card-content">
+                            <h3>Operational Expense Triage</h3>
+                            <p>A full-stack expense import and review app with JSON/CSV ingestion, Zod validation, rule-based anomaly flags, and a PostgreSQL-backed ledger.</p>
+                            <div class="project-tech">
+                                <span>Next.js</span>
+                                <span>TypeScript</span>
+                                <span>Zod</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://ops-expense-triage.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn">View
+                                    Live</a>
+                                <a href="https://github.com/BriceWidger/ops-expense-triage.git" target="_blank" rel="noopener noreferrer" class="btn">View
+                                    Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
                         <a href="https://event-planner-navy.vercel.app/" target="_blank" rel="noopener noreferrer">
                             <img class="project-image" src="images/event_planner_demo.png" alt="Event Planner" loading="lazy" decoding="async">
                         </a>
                         <div class="project-card-content">
                             <h3>Event Planner</h3>
-                            <p>A React-based application for event registration and management, featuring a responsive
-                                design, ticket selection, and PDF ticket generation.</p>
+                            <p>A multi-step event registration app with ticket selection, attendee intake, price calculations, and validated forms. Generates QR codes and PDF tickets.</p>
                             <div class="project-tech">
                                 <span>React.js</span>
+                                <span>TypeScript</span>
                                 <span>Bootstrap</span>
                                 <span>jsPDF</span>
+                                <span>QRCode</span>
                             </div>
                             <div class="project-actions">
                                 <a href="https://event-planner-navy.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn">View
@@ -146,7 +140,7 @@
                         </a>
                         <div class="project-card-content">
                             <h3>Personal Productivity Dashboard</h3>
-                            <p>A local-first dashboard built with Next.js and TypeScript for tracking coding sessions, goals, job applications, and daily tasks.</p>
+                            <p>A local-first dashboard for timed coding sessions, milestone tracking, job applications, and daily tasks, with persistent browser storage.</p>
                             <div class="project-tech">
                                 <span>Next.js</span>
                                 <span>TypeScript</span>
@@ -166,17 +160,16 @@
                         </a>
                         <div class="project-card-content">
                             <h3>AliExpress Clone</h3>
-                            <p>A dynamic and interactive e-commerce website clone built with React.js, featuring product
-                                search, filtering, and a shopping cart.</p>
+                            <p>A multi-page e-commerce storefront with dynamic product views, cart calculations, checkout flows, and a responsive product grid.</p>
                             <div class="project-tech">
-                                <span>React.js</span>
-                                <span>HTML/CSS</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
                                 <span>JavaScript</span>
                             </div>
                             <div class="project-actions">
                                 <a href="https://aliexpress-clone-final.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn">View
                                     Live</a>
-                                <a href="https://github.com/BriceWidger/aliexpress-clone" target="_blank" rel="noopener noreferrer"
+                                <a href="https://github.com/BriceWidger/Aliexpress-clone-final" target="_blank" rel="noopener noreferrer"
                                     class="btn">View Code</a>
                             </div>
                         </div>

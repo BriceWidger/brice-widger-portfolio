@@ -1,7 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   const sections = document.querySelectorAll("section");
   const navLinks = document.querySelectorAll(".timeline ul li a");
-  const progressBars = document.querySelectorAll(".progress-bar");
   const scrollIndicator = document.querySelector(".scroll-indicator");
   const currentYear = document.querySelector("#current-year");
   const timeline = document.querySelector(".timeline");
@@ -70,12 +69,6 @@ document.addEventListener("DOMContentLoaded", () => {
       link.classList.remove("active");
       if (link.getAttribute("href").includes(current)) {
         link.classList.add("active");
-      }
-    });
-
-    progressBars.forEach((bar) => {
-      if (bar.getBoundingClientRect().top < window.innerHeight - 50) {
-        bar.style.width = bar.getAttribute("data-progress") + "%";
       }
     });
 
