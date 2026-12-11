@@ -1,7 +1,7 @@
 {
   "name": "brice-widger-portfolio",
   "version": "1.0.0",
-  "description": "Personal portfolio website for Brice Widger — a front-end developer based in NYC. Showcases projects, skills, education, and contact information.",
+  "description": "Personal portfolio for Brice Widger, showcasing full-stack and front-end software projects, skills, education, and contact information.",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
@@ -9,15 +9,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/BriceWidger/portfolio-project-two.git"
+    "url": "git+https://github.com/BriceWidger/brice-widger-portfolio.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Brice Widger",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/BriceWidger/portfolio-project-two/issues"
+    "url": "https://github.com/BriceWidger/brice-widger-portfolio/issues"
   },
-  "homepage": "https://github.com/BriceWidger/portfolio-project-two#readme",
+  "homepage": "https://brice-widger-portfolio.vercel.app",
   "dependencies": {
     "open": "^10.1.0"
   }

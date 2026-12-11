@@ -1,43 +1,42 @@
-# Portfolio Project
+# Brice Widger Portfolio
 
-## Overview
+Personal portfolio for Brice Widger, a Brooklyn-based software engineer with a B.S. in Software Development. The site presents selected full-stack and front-end projects, technical skills, education, and contact information.
 
-This project is a personal portfolio website that showcases an individual's profile, projects, and skills. It includes an introduction section, a profile picture, and navigation links to different sections of the portfolio.
+**Live site:** https://brice-widger-portfolio.vercel.app
+
+## Selected Projects
+
+- [Operational Expense Triage](https://github.com/BriceWidger/ops-expense-triage) - Next.js, TypeScript, Zod, REST APIs, and Neon PostgreSQL.
+- [Event Planner](https://github.com/BriceWidger/event-planner) - React event registration, pricing, QR ticket generation, PDF export, and venue maps.
+- [Personal Productivity Dashboard](https://github.com/BriceWidger/personal-productivity-dashboard) - Local-first Next.js dashboard for tasks, milestones, coding sessions, and job pipelines.
+- [AliExpress Clone](https://github.com/BriceWidger/Aliexpress-clone-final) - Responsive HTML, CSS, and JavaScript storefront with dynamic product views and cart calculations.
+
+## Tech
+
+- HTML5
+- CSS3
+- JavaScript
+- Responsive design
+- Git and GitHub
+- Vercel deployment
+
+## Run Locally
+
+```bash
+npm install
+npm start
+```
+
+The local server runs at `http://localhost:3000/` and opens the site in your default browser.
 
 ## Project Structure
 
-```
-portfolio-project-two
-├── css
-│   └── styles.css
-├── js
-│   └── script.js
+```text
+.
 ├── index.html
 ├── index.js
+├── css/
+├── js/
+├── images/
 └── README.md
 ```
-
-## Files Description
-
-- **index.html**: Contains the structure of the profile portfolio page. It includes an introduction section, an image, and navigation links for "About Me," "Projects," etc.
-
-- **css/styles.css**: Contains the styles for the profile portfolio page. It defines the layout, colors, fonts, and other visual aspects of the HTML elements.
-
-- **js/script.js**: Contains JavaScript functionality for the profile portfolio page. It includes event listeners for navigation links and interactive features.
-
-## Setup Instructions
-
-1. Clone the repository to your local machine.
-2. Open the `index.html` file in a web browser to view the portfolio.
-3. Modify the `styles.css` file to change the appearance of the portfolio.
-4. Add any JavaScript functionality in the `script.js` file as needed.
-
-## Features
-
-- Responsive design for various screen sizes.
-- Navigation links for easy access to different sections.
-- Customizable styles to match personal branding.
-
-## License
-
-This project is open-source and available for anyone to use and modify.
