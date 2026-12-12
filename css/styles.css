@@ -709,6 +709,14 @@ form textarea {
   color: #555;
 }
 
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 4px 0 8px;
+}
+
 .footer-divider {
   margin: 0 8px;
   color: #888;
