@@ -339,6 +339,9 @@ section.visible {
 #education .content-container,
 #contact .content-container {
   flex-wrap: wrap;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
   word-wrap: break-word;
   text-align: center;
 }
@@ -981,8 +984,12 @@ form textarea:focus {
     font-size: 0.9rem; /* Adjust font size for smaller screens */
   }
 
-  .content-container {
-    padding: 15px; /* Further reduce padding for very small screens */
+  #about .content-container,
+  #skills .content-container,
+  #projects .content-container,
+  #education .content-container,
+  #contact .content-container {
+    padding: 30px 15px;
   }
 
   .full-page {
