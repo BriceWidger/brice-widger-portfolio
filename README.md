@@ -7,7 +7,7 @@ Personal portfolio for Brice Widger, a Brooklyn-based software engineer with a B
 ## Selected Projects
 
 - [Operational Expense Triage](https://github.com/BriceWidger/ops-expense-triage) - Next.js, TypeScript, Zod, REST APIs, and Neon PostgreSQL.
-- [Event Planner](https://github.com/BriceWidger/event-planner) - React event registration, pricing, QR ticket generation, PDF export, and venue maps.
+- [Event Planner](https://github.com/BriceWidger/event-planner) - React and JavaScript event registration, pricing, QR ticket generation, PDF export, and venue maps.
 - [Personal Productivity Dashboard](https://github.com/BriceWidger/personal-productivity-dashboard) - Local-first Next.js dashboard for tasks, milestones, coding sessions, and job pipelines.
 - [AliExpress Clone](https://github.com/BriceWidger/Aliexpress-clone-final) - Responsive HTML, CSS, and JavaScript storefront with dynamic product views and cart calculations.
 
