@@ -687,6 +687,11 @@ form textarea {
   color: #555;
 }
 
+.contact-email {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
 .contact-links {
   display: flex;
   flex-wrap: wrap;
