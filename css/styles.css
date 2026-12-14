@@ -938,29 +938,41 @@ form textarea:focus {
   }
 
   .timeline ul {
-    flex-wrap: wrap; /* Allow navigation items to wrap */
-    justify-content: center; /* Center align items */
+    box-sizing: border-box;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 4px;
+    overflow-x: auto;
+    padding: 4px 10px;
+    scrollbar-width: thin;
   }
 
   .timeline ul li {
-    flex: 1 1 auto; /* Allow items to grow and shrink */
-    text-align: center; /* Center align text */
+    flex: 0 0 auto;
+    margin: 0;
   }
 
   .timeline ul li a {
-    white-space: nowrap; /* Prevent text wrapping */
-    display: inline-block; /* Ensure the text stays inline */
-    overflow: hidden; /* Prevent overflow */
-    text-overflow: ellipsis; /* Add ellipsis if text overflows */
-    padding: 8px 10px; /* Adjust padding for better spacing */
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 12px;
+    white-space: nowrap;
   }
 
   .timeline {
-    padding: 10px 0; /* Adjust padding for smaller screens */
+    position: fixed;
+    justify-content: flex-start;
+    padding: 0;
+  }
+
+  main {
+    margin-top: 56px;
   }
 
   section {
-    scroll-margin-top: 16px;
+    scroll-margin-top: 66px;
   }
 }
 

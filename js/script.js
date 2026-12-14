@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   const handleScroll = () => {
-    let current = "";
+    let current = "introduction";
 
     // If at the very top, set current to introduction
     if (window.scrollY === 0) {
@@ -59,7 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
           section.classList.add("visible");
         }
 
-        if (window.scrollY >= sectionTop - 60) {
+        if (window.scrollY + getScrollOffset() + 1 >= sectionTop) {
           current = section.getAttribute("id");
         }
       });
@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     navLinks.forEach((link) => {
       link.classList.remove("active");
-      if (link.getAttribute("href").includes(current)) {
+      if (link.getAttribute("href") === `#${current}`) {
         link.classList.add("active");
       }
     });

@@ -4,6 +4,8 @@ Personal portfolio for Brice Widger, a Brooklyn-based software engineer with a B
 
 **Live site:** https://brice-widger-portfolio.vercel.app
 
+On mobile, the navigation stays visible and can be swiped horizontally to reach every section.
+
 ## Selected Projects
 
 - [Operational Expense Triage](https://github.com/BriceWidger/ops-expense-triage) - Next.js, TypeScript, Zod, REST APIs, and Neon PostgreSQL.
