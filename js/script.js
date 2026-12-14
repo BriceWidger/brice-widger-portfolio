@@ -54,7 +54,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (
           section.id !== "introduction" &&
-          window.scrollY + window.innerHeight >= sectionTop + sectionHeight / 4
+          window.scrollY + window.innerHeight >=
+            sectionTop + Math.min(sectionHeight / 4, window.innerHeight / 4)
         ) {
           section.classList.add("visible");
         }

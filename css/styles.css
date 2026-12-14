@@ -64,7 +64,7 @@ body:before {
   --card-background: #ffffff;
   --card-shadow: rgba(0, 0, 0, 0.1);
   --border-color: #e0e0e0;
-  --accent-color: #ff6f61; /* Accent color for highlights */
+  --accent-color: #bd403b;
   --button-hover-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Subtle shadow for button hover */
   --section-spacing: 50px; /* Consistent spacing between sections */
   --transition-duration: 0.3s; /* Consistent transition duration */
@@ -109,7 +109,7 @@ h1 {
   font-size: 3rem; /* Increase font size for better emphasis */
   margin-bottom: 24px; /* Adjusted spacing */
   font-weight: 700;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Add shadow for better contrast */
+  text-shadow: none;
   line-height: 1.2; /* Better line height for large text */
 }
 
@@ -233,7 +233,7 @@ button:hover {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 20px; /* Add spacing between buttons */
+  gap: 12px;
   margin-top: 20px; /* Add margin to separate buttons from other elements */
 }
 
@@ -258,9 +258,11 @@ button:hover {
 
 .content-container {
   max-width: 800px;
+  width: 100%;
+  box-sizing: border-box;
   margin: 0 auto;
   padding: 40px 20px; /* Adjusted padding for better spacing */
-  background: rgba(255, 255, 255, 0.95); /* Slightly more opaque for better readability */
+  background: rgba(255, 255, 255, 0.98);
   border-radius: 12px; /* Slightly more rounded for modern look */
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12); /* Enhanced shadow for depth */
   text-align: center;
@@ -269,11 +271,7 @@ button:hover {
   align-items: center;
   justify-content: center;
   gap: 25px; /* Increased gap for better spacing between child elements */
-  transition: transform var(--transition-duration) ease-in-out,
-    box-shadow var(--transition-duration) ease-in-out,
-    border-color var(--transition-duration) ease-in-out;
-  will-change: transform; /* Optimize for transform changes */
-  border: 1px solid rgba(255, 255, 255, 0.2); /* Subtle border for definition */
+  border: 1px solid rgba(255, 255, 255, 0.6);
 }
 
 #about .content-container,
@@ -287,8 +285,6 @@ button:hover {
 
 /* Add animation for section transitions */
 section {
-  opacity: 0;
-  transform: translateY(20px);
   transition: opacity 0.6s ease-out, transform 0.6s ease-out;
 }
 
@@ -303,7 +299,8 @@ section.visible {
   justify-content: center;
   align-items: center;
   min-height: 100vh; /* Ensure it takes up the full viewport height */
-  padding: 20px; /* Remove extra padding */
+  padding: 90px 20px 50px;
+  box-sizing: border-box;
   margin: 0; /* Remove margin to align properly */
   opacity: 1 !important; /* Ensure the introduction section is always visible */
   transform: none !important; /* Prevent any fade-in or animation */
@@ -357,52 +354,49 @@ section.visible {
   word-wrap: break-word;
 }
 
-#projects .projects-container {
+#projects .content-container {
+  max-width: 1000px;
+}
+
+#projects .projects-container .projects-container {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  width: 100%;
   gap: 20px;
 }
 
 #projects .project-card {
-  flex: 1 1 calc(50% - 40px); /* Two cards per row with spacing */
-  max-width: 400px;
+  flex: 1 1 calc(50% - 20px);
+  max-width: 450px;
   box-sizing: border-box;
 }
 
 /* Ensure project tech text is aligned horizontally */
 .project-tech {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 8px; /* Reduced spacing for better compact look */
   align-items: center; /* Align items on the same x-axis */
   flex-wrap: wrap; /* Allow wrapping of items */
   word-wrap: break-word; /* Ensure long words break properly */
-  justify-content: center; /* Maintain center alignment */
 }
 
 .project-tech span {
-  background: linear-gradient(45deg, var(--accent-color), var(--link-color));
-  color: white;
+  background: #eaf3f9;
+  color: #174e70;
   padding: 4px 12px;
   border-radius: 16px; /* Pill-shaped tags */
   font-size: 0.85rem;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.3px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.project-tech span:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
 }
 
 /* Ensure project action buttons are aligned horizontally */
 .project-actions {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 15px; /* Add spacing between buttons */
   align-items: center; /* Align buttons on the same x-axis */
 }
@@ -411,7 +405,7 @@ section.visible {
 .project-actions {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 15px; /* Add spacing between buttons */
   margin-top: 10px; /* Add margin to separate buttons from other elements */
 }
@@ -425,22 +419,22 @@ section.visible {
     box-shadow var(--transition-duration) ease-in-out,
     background-color var(--transition-duration) ease-in-out;
   overflow: hidden;
-  margin-bottom: 20px;
+  margin-bottom: 0;
   max-width: 340px;
   flex: 1 1 calc(50% - 40px);
-  padding: 25px; /* Increased padding for better spacing */
+  padding: 20px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: stretch; /* Stretch content to align */
-  gap: 20px; /* Ensure even spacing between child elements */
-  border: 1px solid rgba(0, 0, 0, 0.05); /* Subtle border for definition */
+  gap: 16px;
+  border: 1px solid #e3e7eb;
 }
 
 .project-card:hover {
   transform: translateY(-3px); /* Consistent with other hover effects */
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Enhanced shadow */
-  border-color: var(--accent-color); /* Accent border on hover */
+  border-color: #c8d8e2;
 }
 
 .project-card img {
@@ -451,21 +445,17 @@ section.visible {
   object-position: left top;
   border-radius: 8px;
   cursor: pointer; /* Change cursor to pointer on hover */
-  transition: transform 0.3s ease-in-out; /* Add smooth hover effect */
-}
-
-.project-card img:hover {
-  transform: scale(1.05); /* Slight zoom effect on hover */
+  display: block;
 }
 
 .project-card-content {
-  padding: 20px; /* Increase padding for better spacing */
-  text-align: center; /* Center content including h3 */
+  padding: 4px 0 0;
+  text-align: left;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   height: 100%; /* Ensure consistent height for content */
-  gap: 20px; /* Add spacing between elements */
+  gap: 16px;
 }
 
 .project-card-content h3 {
@@ -482,12 +472,6 @@ section.visible {
 
 .project-tech {
   margin-bottom: 15px; /* Add margin to separate from buttons */
-}
-
-.content-container:hover {
-  transform: translateY(-3px); /* Reduced lift effect for subtlety */
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18); /* Enhanced shadow on hover */
-  border: 1px solid var(--accent-color); /* Accent border on hover */
 }
 
 .introduction img,
@@ -545,22 +529,14 @@ section.visible {
   text-align: center; /* Ensure text is centered within the link */
   transition: background-color var(--transition-duration) ease-in-out,
     box-shadow var(--transition-duration) ease-in-out;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add shadow for navigation links */
+  border-radius: 6px;
 }
 
 .timeline ul li a:hover,
 .timeline ul li a.active {
   background-color: var(--accent-color);
   color: #fff;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Enhance hover and active effects */
-  transform: scale(1.05); /* Subtle zoom effect */
-}
-
-.timeline ul li a[href="#introduction"].active {
-  background-color: var(--accent-color);
-  color: #fff;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-  transform: scale(1.05);
+  box-shadow: none;
 }
 
 .timeline ul li a:hover {
@@ -671,12 +647,13 @@ form {
   gap: 15px; /* Even spacing between form elements */
   max-width: 400px;
   margin: 0 auto;
-  align-items: center;
+  align-items: stretch;
+  width: 100%;
 }
 
 form label {
   display: block;
-  margin-bottom: 8px;
+  margin-bottom: -8px;
   font-weight: 500;
   color: var(--text-color);
   text-align: left;
@@ -688,6 +665,7 @@ form label {
 form input,
 form textarea {
   width: 100%;
+  box-sizing: border-box;
   padding: 14px 16px; /* Enhanced padding for better proportion */
   border: 2px solid var(--border-color);
   border-radius: 8px; /* Match other elements */
@@ -890,14 +868,14 @@ form textarea:focus {
 }
 
 @media (max-width: 900px) {
-  .projects-container {
+  #projects .projects-container .projects-container {
     flex-direction: column;
     align-items: center;
   }
-  .project-card {
-    max-width: 95%;
+  #projects .project-card {
+    max-width: 450px;
     width: 100%;
-    margin-bottom: 24px;
+    margin-bottom: 0;
     flex: 1 1 100%;
   }
 }
@@ -924,11 +902,10 @@ form textarea:focus {
     gap: 40px; /* Reduced spacing between sections */
   }
 
-  .project-card {
-    margin: 0 auto 20px auto; /* Center horizontally with bottom spacing */
+  #projects .project-card {
+    margin: 0;
     flex: none; /* Remove flex to prevent overflow */
-    width: calc(100% - 40px); /* Account for card's internal padding */
-    max-width: 300px; /* Reasonable max width for mobile */
+    width: 100%;
     padding: 20px; /* Internal padding - accounted for in width calc */
     box-sizing: border-box; /* Include padding in width calculation */
   }
@@ -1004,10 +981,6 @@ form textarea:focus {
   .full-page {
     padding: 50px 10px; /* Further reduced padding for very small screens */
     gap: 30px; /* Reduced spacing between sections */
-  }
-
-  .project-card {
-    margin: 10px;
   }
 
   .scroll-indicator {
