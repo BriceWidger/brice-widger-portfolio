@@ -29,7 +29,9 @@ npm install
 npm start
 ```
 
-The local server runs at `http://localhost:3000/` and opens the site in your default browser.
+The local server runs only on this computer at `http://127.0.0.1:3000/` and opens the site in your default browser. It serves the homepage and files in `css/`, `js/`, and `images/`.
+
+Run `npm test` to check the local server.
 
 ## Project Structure
 
